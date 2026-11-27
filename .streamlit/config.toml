@@ -1,0 +1,7 @@
+# Streamlit theme and server settings
+[theme]
+base = "light"
+primaryColor = "#257de0"
+
+[server]
+headless = true
