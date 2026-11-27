@@ -1009,7 +1009,8 @@ EC.PA,Euronext listed,Europe,France
 ECG,S&P 600 | US listed (Nasdaq screener),US,United States
 ECHO,S&P 500 | US listed (Nasdaq screener),US,United States
 ECL,S&P 500 | US listed (Nasdaq screener),US,United States
-ECMPA.AS,AMX | Euronext listed,Europe,Netherlands
+ECMPA.AS,AMX,Europe,Netherlands
+ECMPM.MI,Euronext listed,Europe,Italy
 ECNL.MI,Euronext listed,Europe,Italy
 ECONB.BR,Euronext listed,Europe,Belgium
 ECPG,S&P 600,US,United States
@@ -2305,7 +2306,7 @@ O,S&P 500 | US listed (Nasdaq screener),US,United States
 OBEL.BR,Euronext listed,Europe,Belgium
 OC,S&P 400 | US listed (Nasdaq screener),US,United States
 OCDO.L,FTSE 250,Europe,United Kingdom
-OCI.AS,AMX | Euronext listed,Europe,Netherlands
+OCI.AS,AMX,Europe,Netherlands
 OCI.L,FTSE 250,Europe,United Kingdom
 OCTV,US listed (Nasdaq screener),US,United States
 OCUL,US listed (Nasdaq screener),US,United States
