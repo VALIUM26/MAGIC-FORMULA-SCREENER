@@ -1,0 +1,39 @@
+# Refreshes fundamentals every day for free on GitHub Actions and commits the
+# updated CSVs. Streamlit Community Cloud redeploys automatically on each commit.
+name: Refresh fundamentals
+
+on:
+  schedule:
+    - cron: "17 4 * * 1-6"      # 04:17 UTC, Monday-Saturday (after US close)
+  workflow_dispatch:             # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write                # needed to commit the refreshed data
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Incremental: only tickers older than 7 days are re-downloaded,
+      # and the run stops after 60 minutes (the rest is picked up next day).
+      - name: Refresh fundamentals
+        run: python refresh_fundamentals.py --max-age-days 7 --time-budget-min 60
+
+      - name: Commit updated data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "Refresh fundamentals $(date -u +%F)"
+          git push
