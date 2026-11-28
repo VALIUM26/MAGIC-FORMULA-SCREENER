@@ -1009,8 +1009,7 @@ EC.PA,Euronext listed,Europe,France
 ECG,S&P 600 | US listed (Nasdaq screener),US,United States
 ECHO,S&P 500 | US listed (Nasdaq screener),US,United States
 ECL,S&P 500 | US listed (Nasdaq screener),US,United States
-ECMPA.AS,AMX,Europe,Netherlands
-ECMPM.MI,Euronext listed,Europe,Italy
+ECMPA.AS,AMX | Euronext listed,Europe,Netherlands
 ECNL.MI,Euronext listed,Europe,Italy
 ECONB.BR,Euronext listed,Europe,Belgium
 ECPG,S&P 600,US,United States
