@@ -251,7 +251,7 @@ APLD,US listed (Nasdaq screener),US,United States
 APLE,S&P 600 | US listed (Nasdaq screener),US,United States
 APN.L,FTSE 250,Europe,United Kingdom
 APO,S&P 500,US,United States
-APOG,S&P 600,US,United States
+APOG,S&P 600 | US listed (Nasdaq screener),US,United States
 APP,S&P 500 | US listed (Nasdaq screener),US,United States
 APPF,S&P 400 | US listed (Nasdaq screener),US,United States
 APPN,US listed (Nasdaq screener),US,United States
@@ -892,7 +892,7 @@ DBK.DE,DAX | EURO STOXX 50,Europe,Germany
 DBV.PA,Euronext listed,Europe,France
 DBX,S&P 400 | US listed (Nasdaq screener),US,United States
 DCC.L,FTSE 100,Europe,United Kingdom
-DCH,S&P 600,US,United States
+DCH,S&P 600 | US listed (Nasdaq screener),US,United States
 DCI,S&P 400 | US listed (Nasdaq screener),US,United States
 DCO,US listed (Nasdaq screener),US,United States
 DCOM,S&P 600,US,United States
@@ -989,7 +989,7 @@ DTG.DE,DAX,Europe,Germany
 DTM,S&P 400,US,United States
 DUK,S&P 500,US,United States
 DUOL,S&P 400 | US listed (Nasdaq screener),US,United States
-DV,S&P 600 | US listed (Nasdaq screener),US,United States
+DV,S&P 600,US,United States
 DVA,S&P 500 | US listed (Nasdaq screener),US,United States
 DVN,S&P 500 | US listed (Nasdaq screener),US,United States
 DX,US listed (Nasdaq screener),US,United States
@@ -1426,7 +1426,7 @@ GSF.OL,Euronext listed,Europe,Norway
 GSHD,S&P 600,US,United States
 GSK.L,FTSE 100,Europe,United Kingdom
 GSP.MI,Euronext listed,Europe,Italy
-GT,S&P 600 | US listed (Nasdaq screener),US,United States
+GT,S&P 600,US,United States
 GTES,S&P 600,US,United States
 GTLB,US listed (Nasdaq screener),US,United States
 GTM,S&P 600,US,United States
@@ -2309,7 +2309,6 @@ OCI.AS,AMX,Europe,Netherlands
 OCI.L,FTSE 250,Europe,United Kingdom
 OCTV,US listed (Nasdaq screener),US,United States
 OCUL,US listed (Nasdaq screener),US,United States
-ODC,US listed (Nasdaq screener),US,United States
 ODET.PA,Euronext listed,Europe,France
 ODF.OL,Euronext listed,Europe,Norway
 ODFB.OL,Euronext listed,Europe,Norway
@@ -2396,6 +2395,7 @@ PAGE.L,FTSE 250,Europe,United Kingdom
 PAH3.DE,DAX,Europe,Germany
 PAHC,S&P 600 | US listed (Nasdaq screener),US,United States
 PANW,S&P 500 | US listed (Nasdaq screener),US,United States
+PAR,US listed (Nasdaq screener),US,United States
 PAR.PA,Euronext listed,Europe,France
 PARB.OL,Euronext listed,Europe,Norway
 PARP.PA,Euronext listed,Europe,France
@@ -2773,6 +2773,7 @@ SAX.DE,MDAX,Europe,Germany
 SB1NO.OL,Euronext listed,Europe,Norway
 SBAC,S&P 500 | US listed (Nasdaq screener),US,United States
 SBCF,S&P 600,US,United States
+SBET,US listed (Nasdaq screener),US,United States
 SBGI,US listed (Nasdaq screener),US,United States
 SBH,S&P 600 | US listed (Nasdaq screener),US,United States
 SBMO.AS,AMX | Euronext listed,Europe,Netherlands
@@ -2897,7 +2898,7 @@ SMG,S&P 400 | US listed (Nasdaq screener),US,United States
 SMIN.L,FTSE 100,Europe,United Kingdom
 SMMT,US listed (Nasdaq screener),US,United States
 SMOP.OL,Euronext listed,Europe,Norway
-SMP,S&P 600,US,United States
+SMP,S&P 600 | US listed (Nasdaq screener),US,United States
 SMPL,S&P 600 | US listed (Nasdaq screener),US,United States
 SMR,US listed (Nasdaq screener),US,United States
 SMT.L,FTSE 100,Europe,United Kingdom
@@ -3122,6 +3123,7 @@ TOL,S&P 400 | US listed (Nasdaq screener),US,United States
 TOM.OL,Euronext listed | OBX,Europe,Norway
 TOM2.AS,Euronext listed,Europe,Netherlands
 TOST,S&P 400 | US listed (Nasdaq screener),US,United States
+TPB,US listed (Nasdaq screener),US,United States
 TPC,S&P 600 | US listed (Nasdaq screener),US,United States
 TPK.L,FTSE 250,Europe,United Kingdom
 TPL,S&P 500 | US listed (Nasdaq screener),US,United States
@@ -3411,6 +3413,7 @@ WMG,S&P 400 | US listed (Nasdaq screener),US,United States
 WMK,US listed (Nasdaq screener),US,United States
 WMS,S&P 400 | US listed (Nasdaq screener),US,United States
 WMT,S&P 500 | US listed (Nasdaq screener),US,United States
+WOLF,US listed (Nasdaq screener),US,United States
 WOR,S&P 600 | US listed (Nasdaq screener),US,United States
 WOSG.L,FTSE 250,Europe,United Kingdom
 WPC,S&P 400 | US listed (Nasdaq screener),US,United States
