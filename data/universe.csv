@@ -135,6 +135,7 @@ AI.PA,CAC 40 | EURO STOXX 50 | Euronext listed,Europe,France
 AIE.L,FTSE 250,Europe,United Kingdom
 AIG,S&P 500,US,United States
 AIN,S&P 600 | US listed (Nasdaq screener),US,United States
+AIP,US listed (Nasdaq screener),US,United States
 AIR,S&P 600 | US listed (Nasdaq screener),US,United States
 AIR.PA,CAC 40 | DAX | EURO STOXX 50 | Euronext listed,Europe,France
 AIT,S&P 400 | US listed (Nasdaq screener),US,United States
@@ -254,7 +255,7 @@ APLD,US listed (Nasdaq screener),US,United States
 APLE,S&P 600 | US listed (Nasdaq screener),US,United States
 APN.L,FTSE 250,Europe,United Kingdom
 APO,S&P 500,US,United States
-APOG,S&P 600,US,United States
+APOG,S&P 600 | US listed (Nasdaq screener),US,United States
 APP,S&P 500 | US listed (Nasdaq screener),US,United States
 APPF,S&P 400 | US listed (Nasdaq screener),US,United States
 APPN,US listed (Nasdaq screener),US,United States
@@ -619,7 +620,6 @@ CB,S&P 500,US,United States
 CBDG.PA,Euronext listed,Europe,France
 CBE.PA,Euronext listed,Europe,France
 CBG.L,FTSE 250,Europe,United Kingdom
-CBIO,US listed (Nasdaq screener),US,United States
 CBK.DE,DAX,Europe,Germany
 CBL,US listed (Nasdaq screener),US,United States
 CBLL,US listed (Nasdaq screener),US,United States
@@ -953,7 +953,7 @@ DLG.MI,Euronext listed,Europe,Italy
 DLN.L,FTSE 250,Europe,United Kingdom
 DLR,S&P 500 | US listed (Nasdaq screener),US,United States
 DLTR,S&P 500 | US listed (Nasdaq screener),US,United States
-DLX,S&P 600 | US listed (Nasdaq screener),US,United States
+DLX,S&P 600,US,United States
 DMC,S&P 600,US,United States
 DNB.OL,Euronext listed | OBX,Europe,Norway
 DNLI,US listed (Nasdaq screener),US,United States
@@ -1542,7 +1542,6 @@ HOS,US listed (Nasdaq screener),US,United States
 HOT.DE,MDAX,Europe,Germany
 HP,S&P 600 | US listed (Nasdaq screener),US,United States
 HPE,S&P 500 | US listed (Nasdaq screener),US,United States
-HPK,US listed (Nasdaq screener),US,United States
 HPQ,S&P 500 | US listed (Nasdaq screener),US,United States
 HPUR.OL,Euronext listed,Europe,Norway
 HQY,S&P 400 | US listed (Nasdaq screener),US,United States
@@ -1777,6 +1776,7 @@ JSG.L,FTSE 250,Europe,United Kingdom
 JUN3.DE,MDAX,Europe,Germany
 JUP.L,FTSE 250,Europe,United Kingdom
 JUVE.MI,Euronext listed,Europe,Italy
+JUVEAA.MI,Euronext listed,Europe,Italy
 JXN,S&P 600,US,United States
 JYSK.CO,OMX Copenhagen 25,Europe,Denmark
 KAI,S&P 600 | US listed (Nasdaq screener),US,United States
@@ -2117,7 +2117,7 @@ MRNA,S&P 500 | US listed (Nasdaq screener),US,United States
 MRO.L,FTSE 100,Europe,United Kingdom
 MRP,S&P 600,US,United States
 MRSH,S&P 500,US,United States
-MRTN,S&P 600,US,United States
+MRTN,S&P 600 | US listed (Nasdaq screener),US,United States
 MRVI,US listed (Nasdaq screener),US,United States
 MRVL,S&P 500 | US listed (Nasdaq screener),US,United States
 MS,S&P 500,US,United States
@@ -2233,6 +2233,7 @@ NKE,S&P 500 | US listed (Nasdaq screener),US,United States
 NKR.OL,Euronext listed,Europe,Norway
 NKT.CO,OMX Copenhagen 25,Europe,Denmark
 NKTR,US listed (Nasdaq screener),US,United States
+NLST,US listed (Nasdaq screener),US,United States
 NLY,S&P 400 | US listed (Nasdaq screener),US,United States
 NMIH,S&P 600,US,United States
 NN,US listed (Nasdaq screener),US,United States
@@ -2323,6 +2324,7 @@ ODF.OL,Euronext listed,Europe,Norway
 ODFB.OL,Euronext listed,Europe,Norway
 ODFL,S&P 500 | US listed (Nasdaq screener),US,United States
 ODL.OL,Euronext listed,Europe,Norway
+ODTX,US listed (Nasdaq screener),US,United States
 OEC.MI,Euronext listed,Europe,Italy
 OET.OL,Euronext listed,Europe,Norway
 OFG,S&P 600,US,United States
@@ -2780,7 +2782,6 @@ SAX.DE,MDAX,Europe,Germany
 SB1NO.OL,Euronext listed,Europe,Norway
 SBAC,S&P 500 | US listed (Nasdaq screener),US,United States
 SBCF,S&P 600,US,United States
-SBET,US listed (Nasdaq screener),US,United States
 SBGI,US listed (Nasdaq screener),US,United States
 SBH,S&P 600 | US listed (Nasdaq screener),US,United States
 SBMO.AS,AMX | Euronext listed,Europe,Netherlands
@@ -2871,6 +2872,7 @@ SIG,S&P 600,US,United States
 SIGHT.PA,Euronext listed,Europe,France
 SIGI,S&P 400,US,United States
 SIKA.SW,SMI,Europe,Switzerland
+SIND,US listed (Nasdaq screener),US,United States
 SIP.BR,Euronext listed,Europe,Belgium
 SIRI,S&P 400 | US listed (Nasdaq screener),US,United States
 SIT.MI,Euronext listed,Europe,Italy
@@ -3061,7 +3063,7 @@ TDSA.LS,Euronext listed,Europe,Portugal
 TDW,S&P 600 | US listed (Nasdaq screener),US,United States
 TDY,S&P 500 | US listed (Nasdaq screener),US,United States
 TE.PA,Euronext listed,Europe,France
-TECH,S&P 500 | US listed (Nasdaq screener),US,United States
+TECH,S&P 500,US,United States
 TECH.OL,Euronext listed,Europe,Norway
 TEF.MC,IBEX 35,Europe,Spain
 TEG.DE,MDAX,Europe,Germany
@@ -3239,13 +3241,13 @@ UNFI,S&P 600 | US listed (Nasdaq screener),US,United States
 UNH,S&P 500 | US listed (Nasdaq screener),US,United States
 UNI.MC,IBEX 35,Europe,Spain
 UNI.MI,Euronext listed | FTSE MIB,Europe,Italy
-UNIT,S&P 600 | US listed (Nasdaq screener),US,United States
+UNIT,S&P 600,US,United States
 UNM,S&P 400,US,United States
 UNP,S&P 500 | US listed (Nasdaq screener),US,United States
 UPBD,S&P 600 | US listed (Nasdaq screener),US,United States
 UPM.HE,OMX Helsinki 25,Europe,Finland
 UPS,S&P 500 | US listed (Nasdaq screener),US,United States
-UPWK,S&P 600 | US listed (Nasdaq screener),US,United States
+UPWK,S&P 600,US,United States
 URBN,S&P 600 | US listed (Nasdaq screener),US,United States
 URI,S&P 500 | US listed (Nasdaq screener),US,United States
 URW.PA,CAC 40 | Euronext listed,Europe,France
