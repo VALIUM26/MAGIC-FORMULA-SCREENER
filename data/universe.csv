@@ -1631,6 +1631,7 @@ IFF,S&P 500 | US listed (Nasdaq screener),US,United States
 IFX.DE,DAX | EURO STOXX 50,Europe,Germany
 IG.MI,Euronext listed | FTSE MIB,Europe,Italy
 IGD.MI,Euronext listed,Europe,Italy
+IGET.L,FTSE 250,Europe,United Kingdom
 IGG.L,FTSE 100,Europe,United Kingdom
 IGV.MI,Euronext listed,Europe,Italy
 IHG.L,FTSE 100,Europe,United Kingdom
@@ -1776,7 +1777,6 @@ JSG.L,FTSE 250,Europe,United Kingdom
 JUN3.DE,MDAX,Europe,Germany
 JUP.L,FTSE 250,Europe,United Kingdom
 JUVE.MI,Euronext listed,Europe,Italy
-JUVEAA.MI,Euronext listed,Europe,Italy
 JXN,S&P 600,US,United States
 JYSK.CO,OMX Copenhagen 25,Europe,Denmark
 KAI,S&P 600 | US listed (Nasdaq screener),US,United States
@@ -2217,6 +2217,7 @@ NEXI.MI,Euronext listed | FTSE MIB,Europe,Italy
 NEXTA.BR,Euronext listed,Europe,Belgium
 NFG,S&P 400,US,United States
 NFLX,S&P 500 | US listed (Nasdaq screener),US,United States
+NG,US listed (Nasdaq screener),US,United States
 NG.L,FTSE 100,Europe,United Kingdom
 NGVT,S&P 600 | US listed (Nasdaq screener),US,United States
 NHC,S&P 600 | US listed (Nasdaq screener),US,United States
@@ -2957,7 +2958,6 @@ SPG,S&P 500 | US listed (Nasdaq screener),US,United States
 SPGI,S&P 500,US,United States
 SPH,US listed (Nasdaq screener),US,United States
 SPHR,S&P 600 | US listed (Nasdaq screener),US,United States
-SPI.L,FTSE 250,Europe,United Kingdom
 SPIE.PA,Euronext listed,Europe,France
 SPM.MI,Euronext listed | FTSE MIB,Europe,Italy
 SPNT,S&P 600,US,United States
