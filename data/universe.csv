@@ -1,5 +1,4 @@
 ticker,index,region,country
-2020.OL,Euronext listed,Europe,Norway
 3IN.L,FTSE 250,Europe,United Kingdom
 74SW.PA,Euronext listed,Europe,France
 8TRA.DE,MDAX,Europe,Germany
@@ -129,6 +128,7 @@ AGX,S&P 600 | US listed (Nasdaq screener),US,United States
 AGYS,S&P 600 | US listed (Nasdaq screener),US,United States
 AHCO,S&P 600 | US listed (Nasdaq screener),US,United States
 AHR,S&P 400 | US listed (Nasdaq screener),US,United States
+AHTS.OL,Euronext listed,Europe,Norway
 AI.PA,CAC 40 | EURO STOXX 50 | Euronext listed,Europe,France
 AIE.L,FTSE 250,Europe,United Kingdom
 AIG,S&P 500,US,United States
@@ -405,7 +405,6 @@ BAX,S&P 500 | US listed (Nasdaq screener),US,United States
 BAYN.DE,DAX | EURO STOXX 50,Europe,Germany
 BB.PA,Euronext listed,Europe,France
 BBIO,US listed (Nasdaq screener),US,United States
-BBNX,US listed (Nasdaq screener),US,United States
 BBOX.L,FTSE 100,Europe,United Kingdom
 BBT,S&P 600,US,United States
 BBVA.MC,EURO STOXX 50 | IBEX 35,Europe,Spain
@@ -1188,7 +1187,6 @@ FCF,S&P 600,US,United States
 FCFS,S&P 400 | US listed (Nasdaq screener),US,United States
 FCH.L,FTSE 250,Europe,United Kingdom
 FCIT.L,FTSE 100,Europe,United Kingdom
-FCMC.PA,Euronext listed,Europe,France
 FCN,S&P 400 | US listed (Nasdaq screener),US,United States
 FCP.LS,Euronext listed,Europe,Portugal
 FCPT,S&P 600 | US listed (Nasdaq screener),US,United States
@@ -1241,7 +1239,6 @@ FIZZ,S&P 600 | US listed (Nasdaq screener),US,United States
 FLEX,S&P 500,US,United States
 FLEXD.LS,Euronext listed,Europe,Portugal
 FLG,S&P 400,US,United States
-FLNC,US listed (Nasdaq screener),US,United States
 FLO,S&P 600,US,United States
 FLOB.BR,Euronext listed,Europe,Belgium
 FLOC,US listed (Nasdaq screener),US,United States
@@ -1284,6 +1281,7 @@ FRE.DE,DAX | MDAX,Europe,Germany
 FRES.L,FTSE 100,Europe,United Kingdom
 FREY.PA,Euronext listed,Europe,France
 FRMI,US listed (Nasdaq screener),US,United States
+FRNM,US listed (Nasdaq screener),US,United States
 FRO.OL,Euronext listed | OBX,Europe,Norway
 FROG,US listed (Nasdaq screener),US,United States
 FRPT,S&P 600 | US listed (Nasdaq screener),US,United States
@@ -2150,7 +2148,6 @@ MUV2.DE,DAX | EURO STOXX 50,Europe,Germany
 MWA,S&P 600 | US listed (Nasdaq screener),US,United States
 MWH,US listed (Nasdaq screener),US,United States
 MXL,S&P 600 | US listed (Nasdaq screener),US,United States
-MYE,US listed (Nasdaq screener),US,United States
 MYI.L,FTSE 250,Europe,United Kingdom
 MYRG,S&P 600 | US listed (Nasdaq screener),US,United States
 MZTI,S&P 400 | US listed (Nasdaq screener),US,United States
@@ -2307,7 +2304,6 @@ OCI.AS,AMX,Europe,Netherlands
 OCI.L,FTSE 250,Europe,United Kingdom
 OCTV,US listed (Nasdaq screener),US,United States
 OCUL,US listed (Nasdaq screener),US,United States
-ODC,US listed (Nasdaq screener),US,United States
 ODET.PA,Euronext listed,Europe,France
 ODF.OL,Euronext listed,Europe,Norway
 ODFB.OL,Euronext listed,Europe,Norway
@@ -3141,7 +3137,6 @@ TRN,S&P 600 | US listed (Nasdaq screener),US,United States
 TRN.L,FTSE 250,Europe,United Kingdom
 TRN.MI,Euronext listed | FTSE MIB,Europe,Italy
 TRNO,S&P 600,US,United States
-TRNS,US listed (Nasdaq screener),US,United States
 TROW,S&P 500,US,United States
 TRS,US listed (Nasdaq screener),US,United States
 TRSB.OL,Euronext listed,Europe,Norway
@@ -3410,7 +3405,6 @@ WMG,S&P 400 | US listed (Nasdaq screener),US,United States
 WMK,US listed (Nasdaq screener),US,United States
 WMS,S&P 400 | US listed (Nasdaq screener),US,United States
 WMT,S&P 500 | US listed (Nasdaq screener),US,United States
-WOLF,US listed (Nasdaq screener),US,United States
 WOR,S&P 600 | US listed (Nasdaq screener),US,United States
 WOSG.L,FTSE 250,Europe,United Kingdom
 WPC,S&P 400 | US listed (Nasdaq screener),US,United States
