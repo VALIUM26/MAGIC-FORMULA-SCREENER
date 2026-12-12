@@ -2135,7 +2135,6 @@ MTSI,S&P 400 | US listed (Nasdaq screener),US,United States
 MTU.PA,Euronext listed,Europe,France
 MTUS,S&P 600,US,United States
 MTV.MI,Euronext listed,Europe,Italy
-MTVAA.MI,Euronext listed,Europe,Italy
 MTX,S&P 600 | US listed (Nasdaq screener),US,United States
 MTX.DE,DAX,Europe,Germany
 MTZ,S&P 400 | US listed (Nasdaq screener),US,United States
@@ -2304,6 +2303,7 @@ OCI.AS,AMX,Europe,Netherlands
 OCI.L,FTSE 250,Europe,United Kingdom
 OCTV,US listed (Nasdaq screener),US,United States
 OCUL,US listed (Nasdaq screener),US,United States
+ODC,US listed (Nasdaq screener),US,United States
 ODET.PA,Euronext listed,Europe,France
 ODF.OL,Euronext listed,Europe,Norway
 ODFB.OL,Euronext listed,Europe,Norway
@@ -3252,7 +3252,6 @@ VACBT.PA,Euronext listed,Europe,France
 VALMT.HE,OMX Helsinki 25,Europe,Finland
 VALUE.AS,Euronext listed,Europe,Netherlands
 VAN.BR,Euronext listed,Europe,Belgium
-VANTI.PA,Euronext listed,Europe,France
 VAR.OL,Euronext listed | OBX,Europe,Norway
 VASTB.BR,Euronext listed,Europe,Belgium
 VC,S&P 400 | US listed (Nasdaq screener),US,United States
