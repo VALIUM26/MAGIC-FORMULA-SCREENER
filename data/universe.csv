@@ -405,6 +405,7 @@ BAX,S&P 500 | US listed (Nasdaq screener),US,United States
 BAYN.DE,DAX | EURO STOXX 50,Europe,Germany
 BB.PA,Euronext listed,Europe,France
 BBIO,US listed (Nasdaq screener),US,United States
+BBNX,US listed (Nasdaq screener),US,United States
 BBOX.L,FTSE 100,Europe,United Kingdom
 BBT,S&P 600,US,United States
 BBVA.MC,EURO STOXX 50 | IBEX 35,Europe,Spain
@@ -1580,7 +1581,7 @@ IAD.L,FTSE 250,Europe,United Kingdom
 IAG.L,FTSE 100,Europe,United Kingdom
 IAG.MC,IBEX 35,Europe,Spain
 IAM.PA,Euronext listed,Europe,France
-IART,S&P 600,US,United States
+IART,S&P 600 | US listed (Nasdaq screener),US,United States
 IBAB.BR,Euronext listed,Europe,Belgium
 IBE.MC,EURO STOXX 50 | IBEX 35,Europe,Spain
 IBKR,S&P 500,US,United States
@@ -3114,7 +3115,6 @@ TOL,S&P 400 | US listed (Nasdaq screener),US,United States
 TOM.OL,Euronext listed | OBX,Europe,Norway
 TOM2.AS,Euronext listed,Europe,Netherlands
 TOST,S&P 400 | US listed (Nasdaq screener),US,United States
-TPB,US listed (Nasdaq screener),US,United States
 TPC,S&P 600 | US listed (Nasdaq screener),US,United States
 TPK.L,FTSE 250,Europe,United Kingdom
 TPL,S&P 500 | US listed (Nasdaq screener),US,United States
@@ -3327,7 +3327,6 @@ VSEC,S&P 600 | US listed (Nasdaq screener),US,United States
 VSH,S&P 600 | US listed (Nasdaq screener),US,United States
 VSNT,S&P 600 | US listed (Nasdaq screener),US,United States
 VST,S&P 500,US,United States
-VSTM,US listed (Nasdaq screener),US,United States
 VSTS,S&P 600 | US listed (Nasdaq screener),US,United States
 VSVS.L,FTSE 250,Europe,United Kingdom
 VSXY,S&P 600 | US listed (Nasdaq screener),US,United States
