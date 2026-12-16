@@ -80,7 +80,7 @@ ADIG,S&P 600,US,United States
 ADM,S&P 500 | US listed (Nasdaq screener),US,United States
 ADM.L,FTSE 100,Europe,United Kingdom
 ADMA,S&P 600 | US listed (Nasdaq screener),US,United States
-ADNT,S&P 600 | US listed (Nasdaq screener),US,United States
+ADNT,S&P 600,US,United States
 ADOC.PA,Euronext listed,Europe,France
 ADP,S&P 500 | US listed (Nasdaq screener),US,United States
 ADP.PA,Euronext listed,Europe,France
@@ -149,7 +149,6 @@ AKOM.PA,Euronext listed,Europe,France
 AKR,S&P 600 | US listed (Nasdaq screener),US,United States
 AKRBP.OL,Euronext listed | OBX,Europe,Norway
 AKSO.OL,Euronext listed,Europe,Norway
-AKVA.OL,Euronext listed,Europe,Norway
 AKW.PA,Euronext listed,Europe,France
 AKZA.AS,AEX | Euronext listed,Europe,Netherlands
 ALAB,US listed (Nasdaq screener),US,United States
@@ -452,7 +451,6 @@ BGEO.L,FTSE 100,Europe,United Kingdom
 BGFD.L,FTSE 250,Europe,United Kingdom
 BGN.MI,Euronext listed | FTSE MIB,Europe,Italy
 BGO.PA,Euronext listed,Europe,France
-BH,US listed (Nasdaq screener),US,United States
 BHE,S&P 600 | US listed (Nasdaq screener),US,United States
 BHF,S&P 400,US,United States
 BHMG.L,FTSE 250,Europe,United Kingdom
@@ -1580,7 +1578,6 @@ HZO,S&P 600,US,United States
 IAD.L,FTSE 250,Europe,United Kingdom
 IAG.L,FTSE 100,Europe,United Kingdom
 IAG.MC,IBEX 35,Europe,Spain
-IAM,US listed (Nasdaq screener),US,United States
 IAM.PA,Euronext listed,Europe,France
 IART,S&P 600 | US listed (Nasdaq screener),US,United States
 IBAB.BR,Euronext listed,Europe,Belgium
@@ -1654,7 +1651,6 @@ INGA.AS,AEX | EURO STOXX 50 | Euronext listed,Europe,Netherlands
 INGM,US listed (Nasdaq screener),US,United States
 INGR,S&P 400 | US listed (Nasdaq screener),US,United States
 INNV,US listed (Nasdaq screener),US,United States
-INOD,US listed (Nasdaq screener),US,United States
 INPHI.AS,Euronext listed,Europe,Netherlands
 INPP.L,FTSE 250,Europe,United Kingdom
 INPST.AS,AMX,Europe,Netherlands
@@ -1698,6 +1694,7 @@ IRMD,US listed (Nasdaq screener),US,United States
 IRON,US listed (Nasdaq screener),US,United States
 IRT,S&P 400 | US listed (Nasdaq screener),US,United States
 IRTC,US listed (Nasdaq screener),US,United States
+IRWD,US listed (Nasdaq screener),US,United States
 ISP.MI,EURO STOXX 50 | Euronext listed | FTSE MIB,Europe,Italy
 ISRG,S&P 500 | US listed (Nasdaq screener),US,United States
 ISS.CO,OMX Copenhagen 25,Europe,Denmark
@@ -2833,7 +2830,6 @@ SGE.L,FTSE 100,Europe,United Kingdom
 SGF.MI,Euronext listed,Europe,Italy
 SGI,S&P 400 | US listed (Nasdaq screener),US,United States
 SGO.PA,CAC 40 | EURO STOXX 50 | Euronext listed,Europe,France
-SGP,US listed (Nasdaq screener),US,United States
 SGRO.L,FTSE 100,Europe,United Kingdom
 SGRO.PA,Euronext listed,Europe,France
 SGRY,US listed (Nasdaq screener),US,United States
@@ -3405,6 +3401,7 @@ WMG,S&P 400 | US listed (Nasdaq screener),US,United States
 WMK,US listed (Nasdaq screener),US,United States
 WMS,S&P 400 | US listed (Nasdaq screener),US,United States
 WMT,S&P 500 | US listed (Nasdaq screener),US,United States
+WOLF,US listed (Nasdaq screener),US,United States
 WOR,S&P 600 | US listed (Nasdaq screener),US,United States
 WOSG.L,FTSE 250,Europe,United Kingdom
 WPC,S&P 400 | US listed (Nasdaq screener),US,United States
@@ -3445,7 +3442,7 @@ XIOR.BR,Euronext listed,Europe,Belgium
 XMTR,US listed (Nasdaq screener),US,United States
 XNCR,S&P 600 | US listed (Nasdaq screener),US,United States
 XOM,S&P 500 | US listed (Nasdaq screener),US,United States
-XPEL,S&P 600 | US listed (Nasdaq screener),US,United States
+XPEL,S&P 600,US,United States
 XPO,S&P 400 | US listed (Nasdaq screener),US,United States
 XPP.L,FTSE 250,Europe,United Kingdom
 XPS.L,FTSE 250,Europe,United Kingdom
@@ -3454,7 +3451,7 @@ XYL,S&P 500 | US listed (Nasdaq screener),US,United States
 XYZ,S&P 500 | US listed (Nasdaq screener),US,United States
 YACHT.MI,Euronext listed,Europe,Italy
 YAR.OL,Euronext listed | OBX,Europe,Norway
-YELP,S&P 600 | US listed (Nasdaq screener),US,United States
+YELP,S&P 600,US,United States
 YETI,S&P 400 | US listed (Nasdaq screener),US,United States
 YNGA.L,FTSE 250,Europe,United Kingdom
 YOU,S&P 600 | US listed (Nasdaq screener),US,United States
