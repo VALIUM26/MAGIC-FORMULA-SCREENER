@@ -2164,7 +2164,7 @@ NATL,S&P 600 | US listed (Nasdaq screener),US,United States
 NAVA.OL,Euronext listed,Europe,Norway
 NAVI,S&P 600,US,United States
 NAVN,US listed (Nasdaq screener),US,United States
-NBA.LS,Euronext listed | PSI,Europe,Portugal
+NBA.LS,Euronext listed,Europe,Portugal
 NBHC,S&P 600,US,United States
 NBIX,S&P 400 | US listed (Nasdaq screener),US,United States
 NBPE.L,FTSE 250,Europe,United Kingdom
@@ -2452,7 +2452,7 @@ PHM,S&P 500 | US listed (Nasdaq screener),US,United States
 PHN.MI,Euronext listed,Europe,Italy
 PHO.OL,Euronext listed,Europe,Norway
 PHP.L,FTSE 250,Europe,United Kingdom
-PHR.LS,Euronext listed | PSI,Europe,Portugal
+PHR.LS,Euronext listed,Europe,Portugal
 PI,S&P 600 | US listed (Nasdaq screener),US,United States
 PIA.MI,Euronext listed,Europe,Italy
 PIG.PA,Euronext listed,Europe,France
@@ -2926,7 +2926,6 @@ SOM.MI,Euronext listed,Europe,Italy
 SOMA.OL,Euronext listed,Europe,Norway
 SON,S&P 400 | US listed (Nasdaq screener),US,United States
 SON.LS,Euronext listed | PSI,Europe,Portugal
-SONC.LS,PSI,Europe,Portugal
 SONO,S&P 600 | US listed (Nasdaq screener),US,United States
 SOP.PA,Euronext listed,Europe,France
 SOUN,US listed (Nasdaq screener),US,United States
@@ -3037,7 +3036,7 @@ TDC,S&P 600 | US listed (Nasdaq screener),US,United States
 TDG,S&P 500 | US listed (Nasdaq screener),US,United States
 TDOC,US listed (Nasdaq screener),US,United States
 TDS,S&P 600 | US listed (Nasdaq screener),US,United States
-TDSA.LS,Euronext listed,Europe,Portugal
+TDSA.LS,Euronext listed | PSI,Europe,Portugal
 TDW,S&P 600 | US listed (Nasdaq screener),US,United States
 TDY,S&P 500 | US listed (Nasdaq screener),US,United States
 TE.PA,Euronext listed,Europe,France
