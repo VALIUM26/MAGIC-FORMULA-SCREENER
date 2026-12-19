@@ -191,6 +191,7 @@ AMBA,US listed (Nasdaq screener),US,United States
 AMBQ,US listed (Nasdaq screener),US,United States
 AMBU-B.CO,OMX Copenhagen 25,Europe,Denmark
 AMC,US listed (Nasdaq screener),US,United States
+AMC.L,FTSE 100,Europe,United Kingdom
 AMCR,S&P 500,US,United States
 AMD,S&P 500 | US listed (Nasdaq screener),US,United States
 AME,S&P 500 | US listed (Nasdaq screener),US,United States
@@ -255,7 +256,6 @@ APPF,S&P 400 | US listed (Nasdaq screener),US,United States
 APPN,US listed (Nasdaq screener),US,United States
 APR.OL,Euronext listed,Europe,Norway
 APTV,S&P 500,US,United States
-AQUA.OL,Euronext listed,Europe,Norway
 AR,S&P 400 | US listed (Nasdaq screener),US,United States
 ARAMI.PA,Euronext listed,Europe,France
 ARCAD.AS,AMX | Euronext listed,Europe,Netherlands
@@ -582,7 +582,6 @@ CABKA.AS,Euronext listed,Europe,Netherlands
 CABLE.AS,Euronext listed,Europe,Netherlands
 CACC,S&P 600,US,United States
 CACI,S&P 400 | US listed (Nasdaq screener),US,United States
-CADLR.OL,Euronext listed,Europe,Norway
 CAF.PA,Euronext listed,Europe,France
 CAG,S&P 600 | US listed (Nasdaq screener),US,United States
 CAH,S&P 500 | US listed (Nasdaq screener),US,United States
@@ -1617,7 +1616,7 @@ IFX.DE,DAX | EURO STOXX 50,Europe,Germany
 IG.MI,Euronext listed | FTSE MIB,Europe,Italy
 IGD.MI,Euronext listed,Europe,Italy
 IGET.L,FTSE 250,Europe,United Kingdom
-IGG.L,FTSE 100,Europe,United Kingdom
+IGG.L,FTSE 250,Europe,United Kingdom
 IGV.MI,Euronext listed,Europe,Italy
 IHG.L,FTSE 100,Europe,United Kingdom
 IHP.L,FTSE 250,Europe,United Kingdom
@@ -2430,7 +2429,6 @@ PEP,S&P 500 | US listed (Nasdaq screener),US,United States
 PETS.L,FTSE 250,Europe,United Kingdom
 PEUG.PA,Euronext listed,Europe,France
 PEXIP.OL,Euronext listed,Europe,Norway
-PEY.L,FTSE 250,Europe,United Kingdom
 PFBC,S&P 600,US,United States
 PFD.L,FTSE 250,Europe,United Kingdom
 PFE,S&P 500 | US listed (Nasdaq screener),US,United States
@@ -2802,13 +2800,13 @@ SEB-A.ST,OMX Stockholm 30,Europe,Sweden
 SEDG,S&P 600,US,United States
 SEI,S&P 600 | US listed (Nasdaq screener),US,United States
 SEIC,S&P 400,US,United States
-SEIT.L,FTSE 250,Europe,United Kingdom
 SELER.PA,Euronext listed,Europe,France
 SEM.LS,Euronext listed | PSI,Europe,Portugal
 SENEA,US listed (Nasdaq screener),US,United States
 SENEB,US listed (Nasdaq screener),US,United States
 SEPN,US listed (Nasdaq screener),US,United States
 SEQI.L,FTSE 250,Europe,United Kingdom
+SER.L,FTSE 250,Europe,United Kingdom
 SERI.MI,Euronext listed,Europe,Italy
 SES.MI,Euronext listed,Europe,Italy
 SESG.PA,Euronext listed,Europe,France
@@ -3031,6 +3029,7 @@ TB.MI,Euronext listed,Europe,Italy
 TBBK,S&P 600,US,United States
 TBCG.L,FTSE 250,Europe,United Kingdom
 TBSO.PA,Euronext listed,Europe,France
+TBTG.L,FTSE 250,Europe,United Kingdom
 TCAP.L,FTSE 250,Europe,United Kingdom
 TDC,S&P 600 | US listed (Nasdaq screener),US,United States
 TDG,S&P 500 | US listed (Nasdaq screener),US,United States
@@ -3332,7 +3331,6 @@ VTOL,S&P 600 | US listed (Nasdaq screener),US,United States
 VTR,S&P 500 | US listed (Nasdaq screener),US,United States
 VTR.PA,Euronext listed,Europe,France
 VTRS,S&P 500 | US listed (Nasdaq screener),US,United States
-VTY.L,FTSE 250,Europe,United Kingdom
 VU.PA,Euronext listed,Europe,France
 VVL.OL,Euronext listed,Europe,Norway
 VVV,S&P 400 | US listed (Nasdaq screener),US,United States
