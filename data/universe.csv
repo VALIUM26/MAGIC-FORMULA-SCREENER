@@ -1645,7 +1645,7 @@ INF.L,FTSE 100,Europe,United Kingdom
 INF.PA,Euronext listed,Europe,France
 INFQ,US listed (Nasdaq screener),US,United States
 INGA.AS,AEX | EURO STOXX 50 | Euronext listed,Europe,Netherlands
-INGM,US listed (Nasdaq screener),US,United States
+INGM,S&P 600 | US listed (Nasdaq screener),US,United States
 INGR,S&P 400 | US listed (Nasdaq screener),US,United States
 INNV,US listed (Nasdaq screener),US,United States
 INOD,US listed (Nasdaq screener),US,United States
@@ -1934,7 +1934,7 @@ LSS.PA,Euronext listed,Europe,France
 LSTR,S&P 400 | US listed (Nasdaq screener),US,United States
 LTA.PA,Euronext listed,Europe,France
 LTC,S&P 600 | US listed (Nasdaq screener),US,United States
-LTH,S&P 600 | US listed (Nasdaq screener),US,United States
+LTH,S&P 400 | S&P 600 | US listed (Nasdaq screener),US,United States
 LTMC.MI,Euronext listed | FTSE MIB,Europe,Italy
 LULU,S&P 500,US,United States
 LUMN,S&P 600 | US listed (Nasdaq screener),US,United States
@@ -2409,7 +2409,6 @@ PCAR,S&P 500 | US listed (Nasdaq screener),US,United States
 PCG,S&P 500,US,United States
 PCGH.L,FTSE 250,Europe,United Kingdom
 PCOR,US listed (Nasdaq screener),US,United States
-PCRX,S&P 600,US,United States
 PCT.L,FTSE 100,Europe,United Kingdom
 PCTY,S&P 400 | US listed (Nasdaq screener),US,United States
 PCVX,US listed (Nasdaq screener),US,United States
@@ -2681,7 +2680,7 @@ ROCK,S&P 600,US,United States
 ROCK-B.CO,OMX Copenhagen 25,Europe,Denmark
 ROG,S&P 600 | US listed (Nasdaq screener),US,United States
 ROGS.OL,Euronext listed,Europe,Norway
-ROIV,S&P 400 | S&P 500,US,United States
+ROIV,S&P 500,US,United States
 ROK,S&P 500 | US listed (Nasdaq screener),US,United States
 ROL,S&P 500 | US listed (Nasdaq screener),US,United States
 ROP,S&P 500 | US listed (Nasdaq screener),US,United States
@@ -3065,7 +3064,7 @@ TFIN,S&P 600,US,United States
 TFX,S&P 600 | US listed (Nasdaq screener),US,United States
 TGS.OL,Euronext listed | OBX,Europe,Norway
 TGT,S&P 500 | US listed (Nasdaq screener),US,United States
-TGTX,S&P 600 | US listed (Nasdaq screener),US,United States
+TGTX,S&P 400 | S&P 600 | US listed (Nasdaq screener),US,United States
 TGYM.MI,Euronext listed,Europe,Italy
 TH,US listed (Nasdaq screener),US,United States
 THC,S&P 400 | US listed (Nasdaq screener),US,United States
@@ -3375,7 +3374,7 @@ WGS,US listed (Nasdaq screener),US,United States
 WH,S&P 400 | US listed (Nasdaq screener),US,United States
 WHA.AS,Euronext listed,Europe,Netherlands
 WHD,S&P 600 | US listed (Nasdaq screener),US,United States
-WHR,S&P 400 | US listed (Nasdaq screener),US,United States
+WHR,US listed (Nasdaq screener),US,United States
 WIIT.MI,Euronext listed,Europe,Italy
 WINA,S&P 600,US,United States
 WING,S&P 400 | US listed (Nasdaq screener),US,United States
