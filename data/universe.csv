@@ -1768,7 +1768,7 @@ KARD,US listed (Nasdaq screener),US,United States
 KBC.BR,BEL 20 | Euronext listed,Europe,Belgium
 KBCA.BR,Euronext listed,Europe,Belgium
 KBH,S&P 400 | US listed (Nasdaq screener),US,United States
-KBR,S&P 400 | US listed (Nasdaq screener),US,United States
+KBR,US listed (Nasdaq screener),US,United States
 KBX.DE,MDAX,Europe,Germany
 KCC.OL,Euronext listed,Europe,Norway
 KCR.HE,OMX Helsinki 25,Europe,Finland
@@ -2172,7 +2172,6 @@ NCLH,S&P 500 | US listed (Nasdaq screener),US,United States
 NCNO,US listed (Nasdaq screener),US,United States
 NDA-FI.HE,EURO STOXX 50 | OMX Helsinki 25,Europe,Finland
 NDA-SE.ST,OMX Stockholm 30,Europe,Sweden
-NDA.CO,OMX Copenhagen 25,Europe,Denmark
 NDA.DE,MDAX,Europe,Germany
 NDAQ,S&P 500,US,United States
 NDSN,S&P 500 | US listed (Nasdaq screener),US,United States
@@ -2956,7 +2955,7 @@ SSE.L,FTSE 100,Europe,United Kingdom
 SSIT.L,FTSE 250,Europe,United Kingdom
 SSL.MI,Euronext listed,Europe,Italy
 SSMR,US listed (Nasdaq screener),US,United States
-SSNC,US listed (Nasdaq screener),US,United States
+SSNC,S&P 400 | US listed (Nasdaq screener),US,United States
 SSPG.L,FTSE 250,Europe,United Kingdom
 ST,S&P 400,US,United States
 STAA,S&P 600 | US listed (Nasdaq screener),US,United States
@@ -3124,6 +3123,7 @@ TRIP,S&P 600,US,United States
 TRLN,US listed (Nasdaq screener),US,United States
 TRLV,US listed (Nasdaq screener),US,United States
 TRMB,S&P 500 | US listed (Nasdaq screener),US,United States
+TRMD-A.CO,OMX Copenhagen 25,Europe,Denmark
 TRMED.OL,Euronext listed,Europe,Norway
 TRMK,S&P 600,US,United States
 TRN,S&P 600 | US listed (Nasdaq screener),US,United States
