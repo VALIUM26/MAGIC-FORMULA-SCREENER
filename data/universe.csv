@@ -709,7 +709,7 @@ CLOV,US listed (Nasdaq screener),US,United States
 CLSK,S&P 600,US,United States
 CLX,S&P 500 | US listed (Nasdaq screener),US,United States
 CMB.MI,Euronext listed,Europe,Italy
-CMBT.BR,Euronext listed,Europe,Belgium
+CMBTO.OL,Euronext listed,Europe,Norway
 CMC,S&P 400 | US listed (Nasdaq screener),US,United States
 CMCOM.AS,Euronext listed,Europe,Netherlands
 CMCSA,S&P 500 | US listed (Nasdaq screener),US,United States
@@ -1002,7 +1002,8 @@ EC.PA,Euronext listed,Europe,France
 ECG,S&P 600 | US listed (Nasdaq screener),US,United States
 ECHO,S&P 500 | US listed (Nasdaq screener),US,United States
 ECL,S&P 500 | US listed (Nasdaq screener),US,United States
-ECMPA.AS,AMX | Euronext listed,Europe,Netherlands
+ECMPA.AS,AMX,Europe,Netherlands
+ECMPM.MI,Euronext listed,Europe,Italy
 ECNL.MI,Euronext listed,Europe,Italy
 ECONB.BR,Euronext listed,Europe,Belgium
 ECPG,S&P 600,US,United States
@@ -2025,6 +2026,9 @@ MGNI,US listed (Nasdaq screener),US,United States
 MGNS.L,FTSE 250,Europe,United Kingdom
 MGRC,S&P 600 | US listed (Nasdaq screener),US,United States
 MGY,S&P 600 | US listed (Nasdaq screener),US,United States
+MHBS1.PA,Euronext listed,Europe,France
+MHBS2.PA,Euronext listed,Europe,France
+MHBS3.PA,Euronext listed,Europe,France
 MHK,S&P 600 | US listed (Nasdaq screener),US,United States
 MHM.PA,Euronext listed,Europe,France
 MHO,S&P 600 | US listed (Nasdaq screener),US,United States
