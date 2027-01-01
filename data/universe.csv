@@ -822,6 +822,7 @@ CSG.AS,Euronext listed,Europe,Netherlands
 CSGP,S&P 500,US,United States
 CSL,S&P 400 | US listed (Nasdaq screener),US,United States
 CSN.L,FTSE 250,Europe,United Kingdom
+CSNV.PA,Euronext listed,Europe,France
 CSP.MI,Euronext listed,Europe,Italy
 CSR,S&P 600,US,United States
 CSTL,US listed (Nasdaq screener),US,United States
@@ -1069,6 +1070,7 @@ ENG.MC,IBEX 35,Europe,Spain
 ENGI.PA,CAC 40 | EURO STOXX 50 | Euronext listed,Europe,France
 ENH.OL,Euronext listed,Europe,Norway
 ENI.MI,EURO STOXX 50 | Euronext listed | FTSE MIB,Europe,Italy
+ENNV.PA,Euronext listed,Europe,France
 ENOG.L,FTSE 250,Europe,United Kingdom
 ENOV,S&P 600 | US listed (Nasdaq screener),US,United States
 ENPH,S&P 600 | US listed (Nasdaq screener),US,United States
@@ -1461,7 +1463,6 @@ HCI,S&P 600,US,United States
 HCO.PA,Euronext listed,Europe,France
 HCSG,S&P 600 | US listed (Nasdaq screener),US,United States
 HD,S&P 500 | US listed (Nasdaq screener),US,United States
-HDF.PA,Euronext listed,Europe,France
 HDP.PA,Euronext listed,Europe,France
 HE,S&P 600,US,United States
 HEDER.OL,Euronext listed,Europe,Norway
@@ -1930,6 +1931,7 @@ LSCC,S&P 400 | US listed (Nasdaq screener),US,United States
 LSEG.L,FTSE 100,Europe,United Kingdom
 LSG.OL,Euronext listed,Europe,Norway
 LSS.PA,Euronext listed,Europe,France
+LSSNV.PA,Euronext listed,Europe,France
 LSTR,S&P 400 | US listed (Nasdaq screener),US,United States
 LTA.PA,Euronext listed,Europe,France
 LTC,S&P 600 | US listed (Nasdaq screener),US,United States
@@ -2138,6 +2140,7 @@ MTZ,S&P 400 | US listed (Nasdaq screener),US,United States
 MU,S&P 500 | US listed (Nasdaq screener),US,United States
 MULTI.OL,Euronext listed,Europe,Norway
 MUR,S&P 400 | US listed (Nasdaq screener),US,United States
+MUREJ.OL,Euronext listed,Europe,Norway
 MUSA,S&P 400 | US listed (Nasdaq screener),US,United States
 MUT.L,FTSE 250,Europe,United Kingdom
 MUV2.DE,DAX | EURO STOXX 50,Europe,Germany
@@ -2753,6 +2756,7 @@ SAN.MC,EURO STOXX 50 | IBEX 35,Europe,Spain
 SAN.PA,CAC 40 | EURO STOXX 50 | Euronext listed,Europe,France
 SAND.ST,OMX Stockholm 30,Europe,Sweden
 SANM,S&P 400 | US listed (Nasdaq screener),US,United States
+SANNV.PA,Euronext listed,Europe,France
 SAP.DE,DAX | EURO STOXX 50,Europe,Germany
 SARO,S&P 400 | US listed (Nasdaq screener),US,United States
 SATS.OL,Euronext listed,Europe,Norway
@@ -2824,6 +2828,7 @@ SGE.L,FTSE 100,Europe,United Kingdom
 SGF.MI,Euronext listed,Europe,Italy
 SGI,S&P 400 | US listed (Nasdaq screener),US,United States
 SGO.PA,CAC 40 | EURO STOXX 50 | Euronext listed,Europe,France
+SGONV.PA,Euronext listed,Europe,France
 SGRO.L,FTSE 100,Europe,United Kingdom
 SGRO.PA,Euronext listed,Europe,France
 SGRY,US listed (Nasdaq screener),US,United States
@@ -3062,6 +3067,7 @@ TFG.AS,Euronext listed,Europe,Netherlands
 TFI.PA,Euronext listed,Europe,France
 TFIF.L,FTSE 250,Europe,United Kingdom
 TFIN,S&P 600,US,United States
+TFINV.PA,Euronext listed,Europe,France
 TFX,S&P 600 | US listed (Nasdaq screener),US,United States
 TGS.OL,Euronext listed | OBX,Europe,Norway
 TGT,S&P 500 | US listed (Nasdaq screener),US,United States
